@@ -1,0 +1,177 @@
+{
+  "genre_share": [
+    {
+      "genre": "Rock",
+      "plays": 23196,
+      "pct": 21.8
+    },
+    {
+      "genre": "Hip-Hop",
+      "plays": 20828,
+      "pct": 19.5
+    },
+    {
+      "genre": "Jazz",
+      "plays": 13898,
+      "pct": 13.0
+    },
+    {
+      "genre": "Pop",
+      "plays": 13879,
+      "pct": 13.0
+    },
+    {
+      "genre": "Country",
+      "plays": 10521,
+      "pct": 9.9
+    },
+    {
+      "genre": "R&B",
+      "plays": 9959,
+      "pct": 9.3
+    },
+    {
+      "genre": "Electronic",
+      "plays": 9106,
+      "pct": 8.5
+    },
+    {
+      "genre": "Indie",
+      "plays": 5163,
+      "pct": 4.8
+    }
+  ],
+  "top_tracks": [
+    {
+      "track": "Velvet Horizon",
+      "artist": "Broken Echo",
+      "genre": "Indie",
+      "plays": 454
+    },
+    {
+      "track": "Crimson Machine",
+      "artist": "Lonely Rain",
+      "genre": "Pop",
+      "plays": 434
+    },
+    {
+      "track": "Midnight Echo",
+      "artist": "Velvet River",
+      "genre": "Country",
+      "plays": 394
+    },
+    {
+      "track": "Velvet Fire",
+      "artist": "Velvet River",
+      "genre": "Country",
+      "plays": 393
+    },
+    {
+      "track": "Neon Avenue",
+      "artist": "Crimson Mirror",
+      "genre": "Rock",
+      "plays": 389
+    },
+    {
+      "track": "Electric Ghost",
+      "artist": "Cosmic City",
+      "genre": "Hip-Hop",
+      "plays": 389
+    },
+    {
+      "track": "Cosmic Ghost",
+      "artist": "Broken River",
+      "genre": "Rock",
+      "plays": 388
+    },
+    {
+      "track": "Endless Static",
+      "artist": "Endless Gravity",
+      "genre": "Jazz",
+      "plays": 370
+    },
+    {
+      "track": "Velvet Heart",
+      "artist": "Crimson Avenue",
+      "genre": "Indie",
+      "plays": 370
+    },
+    {
+      "track": "Broken Heart",
+      "artist": "Cosmic Paradise",
+      "genre": "Pop",
+      "plays": 362
+    }
+  ],
+  "subscription_engagement": [
+    {
+      "subscription": "family",
+      "users": 237,
+      "plays": 21841,
+      "plays_per_user": 92.2
+    },
+    {
+      "subscription": "premium",
+      "users": 440,
+      "plays": 39088,
+      "plays_per_user": 88.8
+    },
+    {
+      "subscription": "free",
+      "users": 523,
+      "plays": 45621,
+      "plays_per_user": 87.2
+    }
+  ],
+  "completion_by_genre": [
+    {
+      "genre": "Indie",
+      "plays": 5163,
+      "completion_pct": 71.0
+    },
+    {
+      "genre": "Hip-Hop",
+      "plays": 20828,
+      "completion_pct": 70.4
+    },
+    {
+      "genre": "Electronic",
+      "plays": 9106,
+      "completion_pct": 70.4
+    },
+    {
+      "genre": "Jazz",
+      "plays": 13898,
+      "completion_pct": 70.3
+    },
+    {
+      "genre": "Country",
+      "plays": 10521,
+      "completion_pct": 70.2
+    },
+    {
+      "genre": "Pop",
+      "plays": 13879,
+      "completion_pct": 69.9
+    },
+    {
+      "genre": "Rock",
+      "plays": 23196,
+      "completion_pct": 69.8
+    },
+    {
+      "genre": "R&B",
+      "plays": 9959,
+      "completion_pct": 69.4
+    }
+  ],
+  "top10pct_play_share": 51.1,
+  "totals": {
+    "users": 1200,
+    "artists": 120,
+    "tracks": 2628,
+    "listens": 106550,
+    "playlists": 1318
+  },
+  "overall_completion": 70.1
+}
